@@ -1,6 +1,6 @@
 [project]
 name = "models-dev"
-version = "1.0.1592"
+version = "1.0.1593"
 description = "Typed Python interface to models.dev API data"
 readme = "README.md"
 requires-python = ">=3.10"
